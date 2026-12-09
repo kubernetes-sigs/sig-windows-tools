@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 # https://devhints.io/bash
 while [[ "$1" =~ ^- && ! "$1" == "--" ]]; do case $1 in
@@ -9,7 +10,7 @@ while [[ "$1" =~ ^- && ! "$1" == "--" ]]; do case $1 in
     shift; repository="$1"
     ;;
   -a | --all )
-    shift; all="1"
+    all="1"
     ;;
 esac; shift; done
 if [[ "$1" == '--' ]]; then shift; fi
